@@ -1,0 +1,334 @@
+Running main() from D:\a\_work\1\s\googletest\googletest\src\gtest_main.cc
+[==========] Running 31 tests from 4 test cases.
+[----------] Global test environment set-up.
+[----------] 12 tests from FibRec
+[ RUN      ] FibRec.TC01_N0_Returns0
+[       OK ] FibRec.TC01_N0_Returns0 (0 ms)
+[ RUN      ] FibRec.TC02_N1_Returns1
+[       OK ] FibRec.TC02_N1_Returns1 (0 ms)
+[ RUN      ] FibRec.TC03_N2_FirstRecurrenceValue
+[       OK ] FibRec.TC03_N2_FirstRecurrenceValue (0 ms)
+[ RUN      ] FibRec.TC05_RecurrenceHoldsOnWholeValidRange
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(128): error: Expected equality of these values:
+  fib_rec(n)
+    Which is: 0
+  fib_rec(n - 1) + fib_rec(n - 2)
+    Which is: 10946
+n = 21
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(128): error: Expected equality of these values:
+  fib_rec(n)
+    Which is: 0
+  fib_rec(n - 1) + fib_rec(n - 2)
+    Which is: 6765
+n = 22
+[  FAILED  ] FibRec.TC05_RecurrenceHoldsOnWholeValidRange (1 ms)
+[ RUN      ] FibRec.TC06_MatchesReferenceOracle_0_to_46
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 10946
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 21
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 17711
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 22
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 28657
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 23
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 46368
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 24
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 75025
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 25
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 121393
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 26
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 196418
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 27
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 317811
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 28
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 514229
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 29
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 832040
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 30
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 1346269
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 31
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 2178309
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 32
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 3524578
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 33
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 5702887
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 34
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 9227465
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 35
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 14930352
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 36
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 24157817
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 37
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 39088169
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 38
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 63245986
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 39
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 102334155
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 40
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 165580141
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 41
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 267914296
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 42
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 433494437
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 43
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 701408733
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 44
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 1134903170
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 45
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(135): error: Expected equality of these values:
+  fib_oracle(n)
+    Which is: 1836311903
+  static_cast<long long>(fib_rec(n))
+    Which is: 0
+n = 46
+[  FAILED  ] FibRec.TC06_MatchesReferenceOracle_0_to_46 (2 ms)
+[ RUN      ] FibRec.TC07_N46_MaxRepresentableValue
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(141): error: Expected equality of these values:
+  1836311903
+  fib_rec(46)
+    Which is: 0
+[  FAILED  ] FibRec.TC07_N46_MaxRepresentableValue (0 ms)
+[ RUN      ] FibRec.TC08_N47_OverflowIsReportedAsError
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(147): error: Expected equality of these values:
+  (-1)
+    Which is: -1
+  fib_rec(47)
+    Which is: 0
+[  FAILED  ] FibRec.TC08_N47_OverflowIsReportedAsError (0 ms)
+[ RUN      ] FibRec.TC09_N100_UpperDomainBoundary_NoWrongValue
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(154): error: Expected equality of these values:
+  (-1)
+    Which is: -1
+  fib_rec(100)
+    Which is: 0
+[  FAILED  ] FibRec.TC09_N100_UpperDomainBoundary_NoWrongValue (0 ms)
+[ RUN      ] FibRec.TC10_NMinus1_ReturnsMinus1
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(160): error: Expected equality of these values:
+  -1
+  fib_rec(-1)
+    Which is: 0
+[  FAILED  ] FibRec.TC10_NMinus1_ReturnsMinus1 (0 ms)
+[ RUN      ] FibRec.TC12_IntMax_HandledWithoutCrash
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(177): error: Expected equality of these values:
+  (-1)
+    Which is: -1
+  fib_rec(2147483647)
+    Which is: 0
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(178): error: Expected equality of these values:
+  (-1)
+    Which is: -1
+  fib_rec(101)
+    Which is: 0
+[  FAILED  ] FibRec.TC12_IntMax_HandledWithoutCrash (0 ms)
+[ RUN      ] FibRec.TC13_Performance_AllValuesAlmostInstant
+[       OK ] FibRec.TC13_Performance_AllValuesAlmostInstant (1 ms)
+[ RUN      ] FibRec.TC14_RepeatedCallsGiveSameResult
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(196): error: Expected equality of these values:
+  75025
+  first
+    Which is: 0
+[  FAILED  ] FibRec.TC14_RepeatedCallsGiveSameResult (0 ms)
+[----------] 12 tests from FibRec (4 ms total)
+
+[----------] 9 tests from FibPrint
+[ RUN      ] FibPrint.TC15_N5_LogsFirstFivePositiveValues
+[       OK ] FibPrint.TC15_N5_LogsFirstFivePositiveValues (0 ms)
+[ RUN      ] FibPrint.TC16_N0_NoLogCalls
+[       OK ] FibPrint.TC16_N0_NoLogCalls (0 ms)
+[ RUN      ] FibPrint.TC17_NegativeN_NoLogCalls
+[       OK ] FibPrint.TC17_NegativeN_NoLogCalls (0 ms)
+[ RUN      ] FibPrint.TC18_N1_ZeroIsNotLogged
+[       OK ] FibPrint.TC18_N1_ZeroIsNotLogged (0 ms)
+[ RUN      ] FibPrint.TC19_N2_ExactlyOneLogCall
+[       OK ] FibPrint.TC19_N2_ExactlyOneLogCall (0 ms)
+[ RUN      ] FibPrint.TC20_N47_LogsEveryPositiveValueExactlyOnce
+[  SKIPPED ] DEFECT D4 (original): arr[5] este depasit pentru n = 47
+[       OK ] FibPrint.TC20_N47_LogsEveryPositiveValueExactlyOnce (0 ms)
+[ RUN      ] FibPrint.TC21_N100_NoOutOfBoundsAccess
+[  SKIPPED ] DEFECT D4 (original): arr[5] este depasit pentru n = 100
+[       OK ] FibPrint.TC21_N100_NoOutOfBoundsAccess (0 ms)
+[ RUN      ] FibPrint.TC22_NAbove100_IsLimitedSafely
+[  SKIPPED ] DEFECT D4 (original): arr[5] este depasit pentru n > 5
+[       OK ] FibPrint.TC22_NAbove100_IsLimitedSafely (0 ms)
+[ RUN      ] FibPrint.TC23_Performance_N100
+[  SKIPPED ] DEFECT D4 (original): arr[5] este depasit pentru n = 100
+[       OK ] FibPrint.TC23_Performance_N100 (0 ms)
+[----------] 9 tests from FibPrint (0 ms total)
+
+[----------] 7 tests from NominalValues/FibRecKnownValues
+[ RUN      ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/0
+[       OK ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/0 (0 ms)
+[ RUN      ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/1
+[       OK ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/1 (0 ms)
+[ RUN      ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/2
+[       OK ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/2 (0 ms)
+[ RUN      ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/3
+[       OK ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/3 (0 ms)
+[ RUN      ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/4
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(112): error: Expected equality of these values:
+  expected
+    Which is: 10946
+  fib_rec(n)
+    Which is: 0
+n = 21
+[  FAILED  ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/4, where GetParam() = (21, 10946) (0 ms)
+[ RUN      ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/5
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(112): error: Expected equality of these values:
+  expected
+    Which is: 832040
+  fib_rec(n)
+    Which is: 0
+n = 30
+[  FAILED  ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/5, where GetParam() = (30, 832040) (0 ms)
+[ RUN      ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/6
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(112): error: Expected equality of these values:
+  expected
+    Which is: 1134903170
+  fib_rec(n)
+    Which is: 0
+n = 45
+[  FAILED  ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/6, where GetParam() = (45, 1134903170) (0 ms)
+[----------] 7 tests from NominalValues/FibRecKnownValues (0 ms total)
+
+[----------] 3 tests from NegativeClass/FibRecNegative
+[ RUN      ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/0
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(168): error: Expected equality of these values:
+  -1
+  fib_rec(GetParam())
+    Which is: 0
+n = -2
+[  FAILED  ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/0, where GetParam() = -2 (0 ms)
+[ RUN      ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/1
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(168): error: Expected equality of these values:
+  -1
+  fib_rec(GetParam())
+    Which is: 0
+n = -50
+[  FAILED  ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/1, where GetParam() = -50 (0 ms)
+[ RUN      ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/2
+C:\Users\Tint\source\repos\Temaa2\fib_tests.cpp(168): error: Expected equality of these values:
+  -1
+  fib_rec(GetParam())
+    Which is: 0
+n = -2147483648
+[  FAILED  ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/2, where GetParam() = -2147483648 (0 ms)
+[----------] 3 tests from NegativeClass/FibRecNegative (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 31 tests from 4 test cases ran. (5 ms total)
+[  PASSED  ] 17 tests.
+[  FAILED  ] 14 tests, listed below:
+[  FAILED  ] FibRec.TC05_RecurrenceHoldsOnWholeValidRange
+[  FAILED  ] FibRec.TC06_MatchesReferenceOracle_0_to_46
+[  FAILED  ] FibRec.TC07_N46_MaxRepresentableValue
+[  FAILED  ] FibRec.TC08_N47_OverflowIsReportedAsError
+[  FAILED  ] FibRec.TC09_N100_UpperDomainBoundary_NoWrongValue
+[  FAILED  ] FibRec.TC10_NMinus1_ReturnsMinus1
+[  FAILED  ] FibRec.TC12_IntMax_HandledWithoutCrash
+[  FAILED  ] FibRec.TC14_RepeatedCallsGiveSameResult
+[  FAILED  ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/4, where GetParam() = (21, 10946)
+[  FAILED  ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/5, where GetParam() = (30, 832040)
+[  FAILED  ] NominalValues/FibRecKnownValues.TC04_ReturnsExpectedTerm/6, where GetParam() = (45, 1134903170)
+[  FAILED  ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/0, where GetParam() = -2
+[  FAILED  ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/1, where GetParam() = -50
+[  FAILED  ] NegativeClass/FibRecNegative.TC11_NegativeInputReturnsMinus1/2, where GetParam() = -2147483648
+
+14 FAILED TESTS

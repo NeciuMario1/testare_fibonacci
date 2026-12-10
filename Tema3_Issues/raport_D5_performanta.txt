@@ -1,0 +1,17 @@
+Running main() from D:\a\_work\1\s\googletest\googletest\src\gtest_main.cc
+[==========] Running 1 test from 1 test case.
+[----------] Global test environment set-up.
+[----------] 1 test from FibRecOriginalNoLimit
+[ RUN      ] FibRecOriginalNoLimit.TC13b_N40_AlmostInstant
+C:\Users\Tint\source\repos\Temaa2\d5_perf_test.cpp(14): error: Expected: (ms) < (50.0), actual: 810.732 vs 50
+durata fib_rec(40): 810.73239999999998 ms
+[  FAILED  ] FibRecOriginalNoLimit.TC13b_N40_AlmostInstant (811 ms)
+[----------] 1 test from FibRecOriginalNoLimit (811 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test case ran. (811 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] FibRecOriginalNoLimit.TC13b_N40_AlmostInstant
+
+ 1 FAILED TEST
